@@ -17,3 +17,8 @@ ___________________________________
 
 <img width="128" height="128" alt="google-start-menu-selected-blue" src="https://github.com/user-attachments/assets/84a2b719-ed3d-442c-ba28-1fe7a85a0920" />
 
+<img width="128" height="128" alt="finder-start-menu" src="https://github.com/user-attachments/assets/88bfd6cd-b8c0-416f-ae5e-e5e400467f50" />
+
+<img width="128" height="128" alt="finder-start-menu-selected" src="https://github.com/user-attachments/assets/9eaa3b90-0b78-4be8-addb-0231a553c191" />
+
+
