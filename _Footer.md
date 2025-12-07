@@ -21,6 +21,7 @@ ___________________________________
 
 <img width="128" height="128" alt="finder-start-menu-selected" src="https://github.com/user-attachments/assets/9eaa3b90-0b78-4be8-addb-0231a553c191" />
 
-<img width="128" height="128" alt="android-desktop-start-menu" src="https://github.com/user-attachments/assets/5410ef3b-cbcb-44a6-82ff-9d9807472ef2" />
+<img width="128" height="128" alt="android-desktop-start-menu" src="https://github.com/user-attachments/assets/c198482d-ccef-4fb6-a60e-0d68617786dc" />
 
-<img width="128" height="128" alt="android-desktop-start-menu-selected" src="https://github.com/user-attachments/assets/3c20995a-a568-4f21-b17c-833f66537ef5" />
+<img width="128" height="128" alt="android-desktop-start-menu-selected" src="https://github.com/user-attachments/assets/0f167fb2-8971-476e-9cfa-3305008cf95d" />
+
