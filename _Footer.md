@@ -29,7 +29,7 @@ ___________________________________
 
 <img width="128" height="128" alt="android-start-normal" src="https://github.com/user-attachments/assets/d837f1ba-cb65-4b81-b56f-b0680c40f0d5" />
 <img width="128" height="128" alt="android-start-select" src="https://github.com/user-attachments/assets/e554a3f7-c96b-41ae-9f3f-3a38f109760c" />
-<img width="128" height="128" alt="android-white-
+<img width="128" height="128" alt="android-white-start-normal" src="https://github.com/user-attachments/assets/9ff604c8-5adc-4b15-b4cd-54b96d4617ca" />
 <img width="128" height="128" alt="android-white-start-select" src="https://github.com/user-attachments/assets/6e4c1bef-b4ba-43a5-93c2-8130ea958a86" />
 start-normal" src="https://github.com/user-attachments/assets/049bd063-1f96-4346-bbc6-b9cde443cd79" />
 
