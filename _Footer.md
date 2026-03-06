@@ -37,3 +37,6 @@ start-normal" src="https://github.com/user-attachments/assets/049bd063-1f96-4346
 <img width="128" height="128" alt="android-white-start-select-small" src="https://github.com/user-attachments/assets/075a320d-4579-4f0b-9099-088af94897ab" />
 
 
+<img width="128" height="128" alt="android-start-smaller" src="https://github.com/user-attachments/assets/37ce4838-752e-431d-9f3c-d8064bf8d242" />
+<img width="128" height="128" alt="android-start-white-smaller" src="https://github.com/user-attachments/assets/ca9a3249-c805-4a93-8a79-866d73cb0d89" />
+
