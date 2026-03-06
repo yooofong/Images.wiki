@@ -33,4 +33,7 @@ ___________________________________
 <img width="128" height="128" alt="android-white-start-select" src="https://github.com/user-attachments/assets/6e4c1bef-b4ba-43a5-93c2-8130ea958a86" />
 start-normal" src="https://github.com/user-attachments/assets/049bd063-1f96-4346-bbc6-b9cde443cd79" />
 
+<img width="128" height="128" alt="android-white-start-normal-small" src="https://github.com/user-attachments/assets/28f36fd2-5e99-4f24-8007-e4a3bd96babd" />
+<img width="128" height="128" alt="android-white-start-select-small" src="https://github.com/user-attachments/assets/075a320d-4579-4f0b-9099-088af94897ab" />
+
 
