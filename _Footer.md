@@ -5,6 +5,7 @@
 
 <img width="11900" height="6916" alt="whale-mode-bg3" src="https://github.com/user-attachments/assets/26a7502f-1205-4dd0-a994-757099d05e0d" />
 
+<img width="128" height="128" alt="icon128" src="https://github.com/user-attachments/assets/f10bec79-701c-41e8-86c6-4483f1db73f8" />
 
 
 
