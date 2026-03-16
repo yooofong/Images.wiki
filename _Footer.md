@@ -2,7 +2,7 @@
 <img width="128" height="128" alt="orbPressedGoogle" src="https://github.com/user-attachments/assets/4e7d326e-cd91-437f-8a19-4619dc900e5f" />
 <img width="128" height="128" alt="orbPointerOverGoogle2" src="https://github.com/user-attachments/assets/d57dde40-9473-48c8-aeeb-746dddedca37" />
 
-
+<img width="15865" height="9221" alt="whale-mode-bg" src="https://github.com/user-attachments/assets/8bf1c089-5438-45e3-a796-d07fd7f11570" />
 
 
 ___________________________________
@@ -40,4 +40,3 @@ start-normal" src="https://github.com/user-attachments/assets/049bd063-1f96-4346
 <img width="128" height="128" alt="android-start-smaller" src="https://github.com/user-attachments/assets/37ce4838-752e-431d-9f3c-d8064bf8d242" />
 <img width="128" height="128" alt="android-start-white-smaller" src="https://github.com/user-attachments/assets/ca9a3249-c805-4a93-8a79-866d73cb0d89" />
 
-<img width="15865" height="9221" alt="whale-mode-bg" src="https://github.com/user-attachments/assets/8bf1c089-5438-45e3-a796-d07fd7f11570" />
