@@ -2,7 +2,8 @@
 <img width="128" height="128" alt="orbPressedGoogle" src="https://github.com/user-attachments/assets/4e7d326e-cd91-437f-8a19-4619dc900e5f" />
 <img width="128" height="128" alt="orbPointerOverGoogle2" src="https://github.com/user-attachments/assets/d57dde40-9473-48c8-aeeb-746dddedca37" />
 
-<img width="7933" height="4611" alt="whale-mode-bg" src="https://github.com/user-attachments/assets/667580c4-f9df-4693-9a7b-eda66ac2fb69" />
+
+<img width="7933" height="4611" alt="whale-mode-bg2" src="https://github.com/user-attachments/assets/ebf5ee9a-fa88-4877-b2ad-faa518231854" />
 
 
 
