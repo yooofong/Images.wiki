@@ -9,6 +9,7 @@
 
 <img width="3808" height="2214" alt="deep-sea-mode" src="https://github.com/user-attachments/assets/e1325d4e-fbb7-4dec-bb28-ae49c19d8c1b" />
 
+<img width="2480" height="2480" alt="finder-logo" src="https://github.com/user-attachments/assets/32383581-8572-4d79-b868-23947b04bb0f" />
 
 
 ___________________________________
