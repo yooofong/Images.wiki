@@ -11,6 +11,8 @@
 
 <img width="2480" height="2480" alt="finder-logo-2" src="https://github.com/user-attachments/assets/4df6eadb-6813-4058-8f87-39b8856ac427" />
 
+<img width="2480" height="2480" alt="finder-logo-3" src="https://github.com/user-attachments/assets/489a4fee-61d3-4d0b-9e03-e1b4a8b54975" />
+
 
 ___________________________________
 
