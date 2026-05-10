@@ -4,6 +4,7 @@
 
 <img width="6319" height="6319" alt="finder-android" src="https://github.com/user-attachments/assets/0ad4638d-43b0-42ec-8ba6-0fa1c5d20307" />
 
+<img width="6319" height="6319" alt="finder-android-small" src="https://github.com/user-attachments/assets/78745f93-5be3-4fdc-9b97-20d0590286a3" />
 
 
 <img width="11900" height="6916" alt="whale-mode-bg3" src="https://github.com/user-attachments/assets/26a7502f-1205-4dd0-a994-757099d05e0d" />
